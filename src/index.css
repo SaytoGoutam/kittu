@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    background-color: #09060a;
+    color: #fff6f2;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background:
+      radial-gradient(circle at 15% 10%, rgba(120, 31, 61, 0.24), transparent 42%),
+      radial-gradient(circle at 85% 22%, rgba(242, 142, 179, 0.14), transparent 40%),
+      radial-gradient(circle at 50% 75%, rgba(226, 187, 110, 0.08), transparent 50%),
+      #09060a;
+  }
+}
+
+.font-display {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-script {
+  font-family: 'Dancing Script', cursive;
+}
+
+/* Dreamy pastel pink & cream stationery card */
+.stationery-card {
+  background: linear-gradient(155deg, rgba(255, 250, 245, 0.97) 0%, rgba(253, 232, 239, 0.95) 55%, rgba(251, 208, 224, 0.92) 100%);
+  color: #3a1222;
+  border: 1px solid rgba(242, 142, 179, 0.45);
+  box-shadow:
+    0 24px 60px -15px rgba(9, 6, 10, 0.72),
+    0 0 40px rgba(251, 208, 224, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Dark luxury glass card */
+.luxury-glass {
+  background: linear-gradient(145deg, rgba(28, 12, 24, 0.78), rgba(16, 8, 15, 0.88));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(247, 178, 203, 0.18);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 246, 242, 0.08);
+}
+
+/* Dreamy pastel blush glass section backdrop */
+.pastel-dream-band {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(251, 208, 224, 0.22), transparent 48%),
+    radial-gradient(circle at 82% 80%, rgba(253, 242, 233, 0.16), transparent 45%),
+    linear-gradient(180deg, rgba(20, 9, 17, 0.96) 0%, rgba(44, 15, 31, 0.92) 50%, rgba(20, 9, 17, 0.97) 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(125deg, #fff5e1 0%, #f5d799 35%, #f7b2cb 70%, #edd196 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rose-gold-ring {
+  box-shadow: 0 0 0 1px rgba(247, 178, 203, 0.26), 0 0 36px rgba(242, 142, 179, 0.18);
+}
+
+/* Custom slim romantic scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c070d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #781f3d, #e2bb6e);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
