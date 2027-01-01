@@ -445,6 +445,18 @@ export const PLAYLIST: SongTrack[] = [
     tempoBpm: 98,
     scaleNotes: [220.0, 261.63, 293.66, 329.63, 392.0, 440.0],
   },
+  {
+    id: 'jiyaara-laage-na',
+    title: 'Jiyaara Laage Na (Kaamil Kar De)',
+    artist: 'For My Kittu ❤️',
+    audioSrc: 'audio/jiyaara-laage-na.mp3',
+    searchQuery: 'Tu Chhoo Ke Mujhe Kaamil Kar De Jiyaara Laage Na',
+    note: '“Tu chhoo ke mujhe kaamil kar de, tujhi mein kahin shaamil kar de… Jiyaara laage na, o yaara tere bina.”',
+    albumGradient: 'from-[#28112b] via-[#140814] to-[#edd196]/40',
+    accentHex: '#fbd0e0',
+    tempoBpm: 84,
+    scaleNotes: [261.63, 293.66, 329.63, 392.0, 440.0, 523.25],
+  },
 ];
 
 export const OPEN_WHEN_LETTERS: OpenWhenItem[] = [

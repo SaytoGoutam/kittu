@@ -29,7 +29,7 @@ export const HinglishLoveSection: React.FC = () => {
         <div className="mb-12 text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#fbd0e0]/45 bg-[#fff5f8]/10 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.22em] text-[#fbd0e0]">
             <Heart className="h-3.5 w-3.5 animate-pulse fill-[#f28eb3] text-[#f28eb3]" />
-            Especially For My Payal (Kittu)
+            specially For My Payal (Kittu)
           </div>
           <h2 className="mt-4 font-display text-3xl font-semibold text-[#fffaf5] sm:text-5xl">
             <span className="font-script text-4xl text-[#fbd0e0] sm:text-6xl">Dil Ki Baatein</span> ❤️
